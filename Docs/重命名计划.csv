@@ -1,0 +1,37 @@
+path,oldName,newName,note
+Assets/Models/ReXueJianHu/Hair/HMK05059.FBX,HMK05059,MDL_HMK05059,头发模型
+Assets/Models/ReXueJianHu/Hair/HMK05059@skin.tga,HMK05059@skin,TEX_HMK05059_D,贴图与模型分开命名
+Assets/Models/ReXueJianHu/Misc/@Skill01_arch_A.FBX,@Skill01_arch_A,FXM_Skill01_arch_A,@前没有模型名，改为特效网格前缀
+Assets/Models/ReXueJianHu/Monster/CDC00010.FBX,CDC00010,MON_CDC00010,怪物主体模型
+Assets/Models/ReXueJianHu/Monster/CDC00010.TGA,CDC00010,TEX_CDC00010_D,贴图
+Assets/Models/ReXueJianHu/Monster/CDC00010@BeAttack.FBX,CDC00010@BeAttack,MON_CDC00010@hit,动作名统一为 hit
+Assets/Models/ReXueJianHu/Monster/CDC00010@Dead.FBX,CDC00010@Dead,MON_CDC00010@dead,动作名统一为 dead
+Assets/Models/ReXueJianHu/Monster/CDC00010@Skill.FBX,CDC00010@Skill,MON_CDC00010@skill,动作名统一为 skill
+Assets/Models/ReXueJianHu/Monster/CDC00010@attack.FBX,CDC00010@attack,MON_CDC00010@attack,动作名统一小写
+Assets/Models/ReXueJianHu/Monster/CDC00010@run.FBX,CDC00010@run,MON_CDC00010@run,动作名统一小写
+Assets/Models/ReXueJianHu/Monster/CDC00010@stand.FBX,CDC00010@stand,MON_CDC00010@idle,动作名统一为 idle
+Assets/Models/ReXueJianHu/Mount/790001.FBX,790001,MNT_790001,坐骑模型
+Assets/Models/ReXueJianHu/Mount/790001@Run.FBX,790001@Run,MNT_790001@run,动作名统一小写
+Assets/Models/ReXueJianHu/Mount/790001@Stand.FBX,790001@Stand,MNT_790001@idle,动作名统一为 idle
+Assets/Models/ReXueJianHu/Mount/790001_1_D.tga,790001_1_D,TEX_790001_1_D,贴图加 TEX_ 前缀
+Assets/Models/ReXueJianHu/NPC/299010.FBX,299010,NPC_299010,NPC 主体模型
+Assets/Models/ReXueJianHu/NPC/299010@Run.FBX,299010@Run,NPC_299010@run,动作名统一小写
+Assets/Models/ReXueJianHu/NPC/299010@Stand.FBX,299010@Stand,NPC_299010@idle,动作名统一为 idle
+Assets/Models/ReXueJianHu/NPC/299010_1_D.tga,299010_1_D,TEX_299010_1_D,贴图加 TEX_ 前缀
+Assets/Models/ReXueJianHu/Pet/@Attack.FBX,@Attack,PET_CBF00010@attack,@前补模型名 CBF00010
+Assets/Models/ReXueJianHu/Pet/@BeAttack.FBX,@BeAttack,PET_CBF00010@hit,@前补模型名，动作名改 hit
+Assets/Models/ReXueJianHu/Pet/@Dead.FBX,@Dead,PET_CBF00010@dead,@前补模型名
+Assets/Models/ReXueJianHu/Pet/@Run.FBX,@Run,PET_CBF00010@run,@前补模型名
+Assets/Models/ReXueJianHu/Pet/@Skill.FBX,@Skill,PET_CBF00010@skill,@前补模型名
+Assets/Models/ReXueJianHu/Pet/@Stand.FBX,@Stand,PET_CBF00010@idle,@前补模型名，动作名改 idle
+Assets/Models/ReXueJianHu/Pet/@Walk.FBX,@Walk,PET_CBF00010@walk,@前补模型名
+Assets/Models/ReXueJianHu/Pet/CBF00010.FBX,CBF00010,PET_CBF00010,宠物主体模型
+Assets/Models/ReXueJianHu/Pet/CBF00010.tga,CBF00010,TEX_CBF00010_D,贴图
+Assets/Models/ReXueJianHu/Weapon/11201.FBX,11201,WPN_11201,武器模型
+Assets/Models/ReXueJianHu/Weapon/11201.tga,11201,TEX_11201_D,贴图
+Assets/Models/ReXueJianHu/Wing/666001.FBX,666001,WNG_666001,翅膀模型
+Assets/Models/ReXueJianHu/Wing/666001_D.tga,666001_D,TEX_666001_D,贴图加 TEX_ 前缀
+Assets/Models/ReXueJianHu/Wing/@Idle.FBX,@Idle,WNG_666001@idle,@前补模型名
+Assets/RXJH_TEST/Ki aura arcane.prefab,Ki aura arcane,FX_Aura_Ki_Arcane,去掉空格
+Assets/RXJH_TEST/fx_Summoner_z_b.prefab,fx_Summoner_z_b,FX_Summon_MagicCircle_B,统一 FX_ 前缀
+Assets/RXJH_TEST/NPC_299010.mat,NPC_299010,MAT_NPC_299010,材质加 MAT_ 前缀
