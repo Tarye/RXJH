@@ -2,67 +2,57 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!21 &2100000
 Material:
-  serializedVersion: 3
+  serializedVersion: 8
   m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
   m_Name: D_chibang_03_p
   m_Shader: {fileID: 4800000, guid: bb1c7a9a1f9ded8418667cd1bc870970, type: 3}
-  m_ShaderKeywords: []
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
   m_SavedProperties:
-    serializedVersion: 2
+    serializedVersion: 3
     m_TexEnvs:
-      data:
-        first:
-          name: _MainTex
-        second:
-          m_Texture: {fileID: 2800000, guid: 4ff570c15bc2b6c47bef4c179efd2178, type: 3}
-          m_Scale: {x: 1, y: 1}
-          m_Offset: {x: 0, y: 0}
-      data:
-        first:
-          name: _AlphaTex
-        second:
-          m_Texture: {fileID: 2800000, guid: aa154c67403ebe542b5bdd1989ca89e5, type: 3}
-          m_Scale: {x: 1, y: 1}
-          m_Offset: {x: 0, y: 0}
-      data:
-        first:
-          name: _Layer1Tex
-        second:
-          m_Texture: {fileID: 2800000, guid: a09cc17f361a9fd478faf5d3d91f0357, type: 3}
-          m_Scale: {x: 1, y: 1}
-          m_Offset: {x: 0, y: 0}
-      data:
-        first:
-          name: _NosieTex
-        second:
-          m_Texture: {fileID: 0}
-          m_Scale: {x: 1, y: 1}
-          m_Offset: {x: 0, y: 0}
+    - _AlphaTex:
+        m_Texture: {fileID: 2800000, guid: aa154c67403ebe542b5bdd1989ca89e5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Layer1Tex:
+        m_Texture: {fileID: 2800000, guid: a09cc17f361a9fd478faf5d3d91f0357, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 4ff570c15bc2b6c47bef4c179efd2178, type: 3}
+        m_Scale: {x: 0.125, y: 0.25}
+        m_Offset: {x: 0.625, y: 1}
+    - _NosieTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
     m_Floats:
-      data:
-        first:
-          name: _HighLight
-        second: 1.28999996
-      data:
-        first:
-          name: _DeltaTime
-        second: 0
-      data:
-        first:
-          name: _Strenth
-        second: 8.35999966
+    - _DeltaTime: 0
+    - _DotPower: 0
+    - _DotStrenth: 0
+    - _HighLight: 1.29
+    - _LightDirX: 0
+    - _LightDirY: 0
+    - _LightDirZ: 0
+    - _LightStrenth: 1
+    - _Strenth: 8.36
     m_Colors:
-      data:
-        first:
-          name: _Color
-        second: {r: 1, g: 1, b: 1, a: 1}
-      data:
-        first:
-          name: _CtrlColor
-        second: {r: 1, g: 1, b: 1, a: 1}
-      data:
-        first:
-          name: _HitColor
-        second: {r: 0, g: 0, b: 0, a: 0}
+    - _AddColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _CtrlColor: {r: 1, g: 1, b: 1, a: 1}
+    - _HitColor: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []

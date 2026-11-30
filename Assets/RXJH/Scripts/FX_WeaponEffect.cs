@@ -35,6 +35,17 @@ namespace RXJH
         [Tooltip("包围盒倍数，1.05 = 稍微超出武器一点")]
         public float fitScale = 1.05f;
 
+        [Range(0f, 1f)]
+        [Tooltip("贴合范围起点：0 = 刀柄那端，1 = 刀尖那端")]
+        public float fitStart = 0f;
+
+        [Range(0f, 1f)]
+        [Tooltip("贴合范围终点：0.5~1 就是只要上半部分")]
+        public float fitEnd = 1f;
+
+        [Tooltip("范围方向反了（结果跑到下半部分）时勾上")]
+        public bool flipRange = false;
+
         [Tooltip("另一种全身覆盖方式：把 Shape 指向武器网格表面")]
         public bool bindShapeToMesh = false;
 
@@ -171,21 +182,43 @@ namespace RXJH
             if (worldSize.y > worldSize[axis]) axis = 1;
             if (worldSize.z > worldSize[axis]) axis = 2;
 
+            float t0 = Mathf.Clamp01(Mathf.Min(fitStart, fitEnd));
+            float t1 = Mathf.Clamp01(Mathf.Max(fitStart, fitEnd));
+
+            if (flipRange)
+            {
+                float n0 = 1f - t1;
+                float n1 = 1f - t0;
+                t0 = n0;
+                t1 = n1;
+            }
+
+            float span = Mathf.Max(0.02f, t1 - t0);
+            float mid = (t0 + t1) * 0.5f;
+            bool rangeActive = t0 > 0.001f || t1 < 0.999f;
+
             Vector3 axisDir = axis == 0 ? Vector3.right : (axis == 1 ? Vector3.up : Vector3.forward);
             Vector3 worldAxis = rend.transform.TransformDirection(axisDir).normalized;
+
+            Vector3 worldCenter = b.center + axisDir * (b.extents[axis] * (mid * 2f - 1f));
+            Vector3 worldCenterPoint = rend.transform.TransformPoint(worldCenter);
 
             for (int i = 0; i < systems.Count; i++)
             {
                 var ps = systems[i];
                 var shape = ps.shape;
 
-                if (shape.shapeType != ParticleSystemShapeType.Box &&
-                    shape.shapeType != ParticleSystemShapeType.BoxShell &&
-                    shape.shapeType != ParticleSystemShapeType.BoxEdge)
-                    continue;
+                bool isBox = shape.shapeType == ParticleSystemShapeType.Box ||
+                             shape.shapeType == ParticleSystemShapeType.BoxShell ||
+                             shape.shapeType == ParticleSystemShapeType.BoxEdge;
+
+                if (!isBox)
+                {
+                    if (!rangeActive) continue;
+                    shape.shapeType = ParticleSystemShapeType.Box;
+                }
 
                 Transform t = ps.transform;
-                Vector3 center = t.InverseTransformPoint(b.center);
                 Vector3 axisLocal = t.InverseTransformDirection(worldAxis).normalized;
                 Vector3 sizeLocal = t.InverseTransformVector(worldSize);
                 sizeLocal = new Vector3(Mathf.Abs(sizeLocal.x), Mathf.Abs(sizeLocal.y), Mathf.Abs(sizeLocal.z));
@@ -195,9 +228,9 @@ namespace RXJH
                 float w2 = sizeLocal[(axis + 2) % 3];
 
                 shape.enabled = true;
-                shape.position = center;
+                shape.position = t.InverseTransformPoint(worldCenterPoint);
                 shape.rotation = Quaternion.FromToRotation(Vector3.forward, axisLocal).eulerAngles;
-                shape.scale = new Vector3(w1 * fitScale, w2 * fitScale, len * fitScale);
+                shape.scale = new Vector3(w1 * fitScale, w2 * fitScale, len * span * fitScale);
             }
         }
 
