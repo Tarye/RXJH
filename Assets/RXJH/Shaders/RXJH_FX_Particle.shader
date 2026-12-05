@@ -17,6 +17,9 @@ Shader "RXJH/FX/Particle"
         [Toggle] _SoftParticles ("Soft Particles", Float) = 0
         _SoftDistance ("Soft Distance", Range(0.01, 3)) = 0.4
         _Cutoff ("Alpha Cutoff", Range(0, 0.5)) = 0.001
+        [Toggle] _EdgeFade ("Edge Fade (V)", Float) = 0
+        _EdgeWidth ("Edge Width", Range(0.01, 0.5)) = 0.35
+        _EdgePower ("Edge Power", Range(0.5, 4)) = 1.5
     }
 
     SubShader
@@ -49,6 +52,7 @@ Shader "RXJH/FX/Particle"
                 fixed4 color : COLOR;
                 float4 projPos : TEXCOORD1;
                 float eyeDepth : TEXCOORD2;
+                float2 uvRaw : TEXCOORD3;
             };
 
             sampler2D _MainTex;
@@ -59,13 +63,17 @@ Shader "RXJH/FX/Particle"
             float _ScrollY;
             float _SoftDistance;
             float _Cutoff;
+            float _EdgeFade;
+            float _EdgeWidth;
+            float _EdgePower;
             UNITY_DECLARE_DEPTH_TEXTURE(_CameraDepthTexture);
 
             v2f vert (appdata v)
             {
                 v2f o;
                 o.pos = UnityObjectToClipPos(v.vertex);
-                o.uv = TRANSFORM_TEX(v.uv, _MainTex) + float2(_ScrollX, _ScrollY) * _Time.y;
+                o.uvRaw = TRANSFORM_TEX(v.uv, _MainTex);
+                o.uv = o.uvRaw + float2(_ScrollX, _ScrollY) * _Time.y;
                 o.color = v.color * _Color;
                 o.projPos = ComputeScreenPos(o.pos);
                 o.eyeDepth = -mul(UNITY_MATRIX_MV, v.vertex).z;
@@ -82,6 +90,12 @@ Shader "RXJH/FX/Particle"
                     float sceneDepth = LinearEyeDepth(SAMPLE_DEPTH_TEXTURE_PROJ(_CameraDepthTexture, UNITY_PROJ_COORD(i.projPos)));
                     soft = saturate((sceneDepth - i.eyeDepth) / max(_SoftDistance, 0.001));
                 #endif
+
+                if (_EdgeFade > 0.5)
+                {
+                    float vf = saturate(min(i.uvRaw.y, 1.0 - i.uvRaw.y) / max(_EdgeWidth, 0.001));
+                    col.a *= pow(vf, _EdgePower);
+                }
 
                 col.a *= soft;
                 clip(col.a - _Cutoff);

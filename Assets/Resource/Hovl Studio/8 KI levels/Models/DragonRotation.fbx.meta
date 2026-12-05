@@ -1,83 +1,227 @@
 fileFormatVersion: 2
 guid: 2b07f7ed2cc6e66478ee67336f68ce5f
 ModelImporter:
-  serializedVersion: 22
-  fileIDToRecycleName:
-    100000: Armature
-    100002: Bone
-    100004: Bone.001
-    100006: Bone.002
-    100008: Bone.003
-    100010: Bone.004
-    100012: Bone.005
-    100014: Bone.006
-    100016: Bone.007
-    100018: Bone.008
-    100020: Bone.009
-    100022: Bone.010
-    100024: Bone.011
-    100026: Bone.012
-    100028: Bone.013
-    100030: Bone.014
-    100032: Bone.015
-    100034: Bone.016
-    100036: Bone.017
-    100038: Bone.018
-    100040: Bone.019
-    100042: Bone.020
-    100044: Bone.021
-    100046: Bone.022
-    100048: Bone.023
-    100050: Bone.024
-    100052: Bone.025
-    100054: Bone.026
-    100056: Bone.027
-    100058: Bone.028
-    100060: Bone.029
-    100062: Dragon
-    100064: //RootNode
-    400000: Armature
-    400002: Bone
-    400004: Bone.001
-    400006: Bone.002
-    400008: Bone.003
-    400010: Bone.004
-    400012: Bone.005
-    400014: Bone.006
-    400016: Bone.007
-    400018: Bone.008
-    400020: Bone.009
-    400022: Bone.010
-    400024: Bone.011
-    400026: Bone.012
-    400028: Bone.013
-    400030: Bone.014
-    400032: Bone.015
-    400034: Bone.016
-    400036: Bone.017
-    400038: Bone.018
-    400040: Bone.019
-    400042: Bone.020
-    400044: Bone.021
-    400046: Bone.022
-    400048: Bone.023
-    400050: Bone.024
-    400052: Bone.025
-    400054: Bone.026
-    400056: Bone.027
-    400058: Bone.028
-    400060: Bone.029
-    400062: Dragon
-    400064: //RootNode
-    2100000: Dragon.002
-    4300000: Dragon
-    7400000: DragonRotation
-    9500000: //RootNode
-    13700000: Dragon
-    2186277476908879412: ImportLogs
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: Armature
+  - first:
+      1: 100002
+    second: Bone
+  - first:
+      1: 100004
+    second: Bone.001
+  - first:
+      1: 100006
+    second: Bone.002
+  - first:
+      1: 100008
+    second: Bone.003
+  - first:
+      1: 100010
+    second: Bone.004
+  - first:
+      1: 100012
+    second: Bone.005
+  - first:
+      1: 100014
+    second: Bone.006
+  - first:
+      1: 100016
+    second: Bone.007
+  - first:
+      1: 100018
+    second: Bone.008
+  - first:
+      1: 100020
+    second: Bone.009
+  - first:
+      1: 100022
+    second: Bone.010
+  - first:
+      1: 100024
+    second: Bone.011
+  - first:
+      1: 100026
+    second: Bone.012
+  - first:
+      1: 100028
+    second: Bone.013
+  - first:
+      1: 100030
+    second: Bone.014
+  - first:
+      1: 100032
+    second: Bone.015
+  - first:
+      1: 100034
+    second: Bone.016
+  - first:
+      1: 100036
+    second: Bone.017
+  - first:
+      1: 100038
+    second: Bone.018
+  - first:
+      1: 100040
+    second: Bone.019
+  - first:
+      1: 100042
+    second: Bone.020
+  - first:
+      1: 100044
+    second: Bone.021
+  - first:
+      1: 100046
+    second: Bone.022
+  - first:
+      1: 100048
+    second: Bone.023
+  - first:
+      1: 100050
+    second: Bone.024
+  - first:
+      1: 100052
+    second: Bone.025
+  - first:
+      1: 100054
+    second: Bone.026
+  - first:
+      1: 100056
+    second: Bone.027
+  - first:
+      1: 100058
+    second: Bone.028
+  - first:
+      1: 100060
+    second: Bone.029
+  - first:
+      1: 100062
+    second: Dragon
+  - first:
+      1: 100064
+    second: //RootNode
+  - first:
+      4: 400000
+    second: Armature
+  - first:
+      4: 400002
+    second: Bone
+  - first:
+      4: 400004
+    second: Bone.001
+  - first:
+      4: 400006
+    second: Bone.002
+  - first:
+      4: 400008
+    second: Bone.003
+  - first:
+      4: 400010
+    second: Bone.004
+  - first:
+      4: 400012
+    second: Bone.005
+  - first:
+      4: 400014
+    second: Bone.006
+  - first:
+      4: 400016
+    second: Bone.007
+  - first:
+      4: 400018
+    second: Bone.008
+  - first:
+      4: 400020
+    second: Bone.009
+  - first:
+      4: 400022
+    second: Bone.010
+  - first:
+      4: 400024
+    second: Bone.011
+  - first:
+      4: 400026
+    second: Bone.012
+  - first:
+      4: 400028
+    second: Bone.013
+  - first:
+      4: 400030
+    second: Bone.014
+  - first:
+      4: 400032
+    second: Bone.015
+  - first:
+      4: 400034
+    second: Bone.016
+  - first:
+      4: 400036
+    second: Bone.017
+  - first:
+      4: 400038
+    second: Bone.018
+  - first:
+      4: 400040
+    second: Bone.019
+  - first:
+      4: 400042
+    second: Bone.020
+  - first:
+      4: 400044
+    second: Bone.021
+  - first:
+      4: 400046
+    second: Bone.022
+  - first:
+      4: 400048
+    second: Bone.023
+  - first:
+      4: 400050
+    second: Bone.024
+  - first:
+      4: 400052
+    second: Bone.025
+  - first:
+      4: 400054
+    second: Bone.026
+  - first:
+      4: 400056
+    second: Bone.027
+  - first:
+      4: 400058
+    second: Bone.028
+  - first:
+      4: 400060
+    second: Bone.029
+  - first:
+      4: 400062
+    second: Dragon
+  - first:
+      4: 400064
+    second: //RootNode
+  - first:
+      21: 2100000
+    second: Dragon.002
+  - first:
+      43: 4300000
+    second: Dragon
+  - first:
+      74: 7400000
+    second: DragonRotation
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: Dragon
+  - first:
+      41386430: 2186277476908879412
+    second: ImportLogs
   externalObjects: {}
   materials:
-    importMaterials: 1
+    materialImportMode: 1
     materialName: 0
     materialSearch: 1
     materialLocation: 1
@@ -86,6 +230,7 @@ ModelImporter:
     bakeSimulation: 0
     resampleCurves: 0
     optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
     motionNodeName: 
     rigImportErrors: 
     rigImportWarnings: 
@@ -106,6 +251,7 @@ ModelImporter:
     - serializedVersion: 16
       name: DragonRotation
       takeName: Armature|DragonRotation
+      internalID: 0
       firstFrame: 0
       lastFrame: 100
       wrapMode: 0
@@ -137,32 +283,49 @@ ModelImporter:
     globalScale: 1
     meshCompression: 0
     addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 0
     importVisibility: 0
     importBlendShapes: 1
     importCameras: 0
     importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
     swapUVChannels: 0
     generateSecondaryUV: 0
     useFileUnits: 1
-    optimizeMeshForGPU: 1
     keepQuads: 0
     weldVertices: 1
+    bakeAxisConversion: 0
     preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
     indexFormat: 0
     secondaryUVAngleDistortion: 8
     secondaryUVAreaDistortion: 15.000001
     secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
     secondaryUVPackMargin: 4
     useFileScale: 1
+    strictVertexDataChecks: 0
   tangentSpace:
     normalSmoothAngle: 60
     normalImportMode: 0
     tangentImportMode: 3
     normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
   importAnimation: 1
-  copyAvatar: 0
   humanDescription:
-    serializedVersion: 2
+    serializedVersion: 3
     human: []
     skeleton: []
     armTwist: 0.5
@@ -172,14 +335,19 @@ ModelImporter:
     armStretch: 0.05
     legStretch: 0.05
     feetSpacing: 0
+    globalScale: 1
     rootMotionBoneName: 
-    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
     hasTranslationDoF: 0
     hasExtraRoot: 1
     skeletonHasParents: 1
   lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
   additionalBone: 0
   userData: 
   assetBundleName: 
