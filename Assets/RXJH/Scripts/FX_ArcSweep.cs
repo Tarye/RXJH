@@ -22,6 +22,19 @@ namespace RXJH
         [Tooltip("弧长 0~1：0.25 = 90 度，0.33 = 120 度，0.5 = 180 度")]
         public float arcLength = 0.33f;
 
+        [Header("粗细")]
+        [Range(0.005f, 0.5f)]
+        [Tooltip("环带半宽（UV 单位）。0.5 = 实心扇形；0.05 = 细线；0.15 = 中等")]
+        public float thickness = 0.5f;
+
+        [Range(0f, 0.5f)]
+        [Tooltip("环带中心半径（UV 单位）。细线时一般是 0.35~0.45")]
+        public float radius = 0.35f;
+
+        [Range(0.001f, 0.2f)]
+        [Tooltip("环带内外边缘的柔化宽度")]
+        public float radialSoftness = 0.02f;
+
         [Header("扫动")]
         [Tooltip("总扫角（度）")]
         public float sweepAngle = 60f;
@@ -59,6 +72,15 @@ namespace RXJH
                 var mat = target.material;
                 if (mat != null && mat.HasProperty("_ArcLength"))
                     mat.SetFloat("_ArcLength", Mathf.Clamp(arcLength, 0.01f, 1f));
+
+                if (mat != null && mat.HasProperty("_Thickness"))
+                    mat.SetFloat("_Thickness", Mathf.Clamp(thickness, 0.001f, 0.5f));
+
+                if (mat != null && mat.HasProperty("_Radius"))
+                    mat.SetFloat("_Radius", Mathf.Clamp(radius, 0f, 0.5f));
+
+                if (mat != null && mat.HasProperty("_RadialSoftness"))
+                    mat.SetFloat("_RadialSoftness", Mathf.Clamp(radialSoftness, 0.001f, 0.2f));
                 else
                     Debug.LogWarning("[ArcSweep] 材质没有 _ArcLength，确认 Shader 是 RXJH/FX/ArcRing");
             }

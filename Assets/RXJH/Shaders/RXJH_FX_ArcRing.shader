@@ -9,6 +9,9 @@ Shader "RXJH/FX/ArcRing"
         _ArcStart ("Arc Start (0-1)", Range(0, 1)) = 0
         _ArcLength ("Arc Length (0-1)", Range(0.02, 1)) = 0.5
         _Softness ("Edge Softness", Range(0.001, 0.2)) = 0.03
+        _Radius ("Ring Radius (0-0.5)", Range(0, 0.5)) = 0.35
+        _Thickness ("Ring Thickness (0-0.5)", Range(0.001, 0.5)) = 0.5
+        _RadialSoftness ("Radial Softness", Range(0.001, 0.2)) = 0.02
     }
 
     SubShader
@@ -47,6 +50,9 @@ Shader "RXJH/FX/ArcRing"
             float _ArcStart;
             float _ArcLength;
             float _Softness;
+            float _Radius;
+            float _Thickness;
+            float _RadialSoftness;
 
             v2f vert (appdata v)
             {
@@ -69,6 +75,15 @@ Shader "RXJH/FX/ArcRing"
 
                 float a = smoothstep(0.0, _Softness, rel)
                         * smoothstep(0.0, _Softness, _ArcLength - rel);
+
+                // 径向裁剪：只保留半径 [_Radius - _Thickness, _Radius + _Thickness] 的环带
+                // _Thickness = 0.5 时覆盖整个圆盘（保持旧的实心扇形效果）
+                float r = length(d);
+                float inner = _Radius - _Thickness;
+                float outer = _Radius + _Thickness;
+                float band = smoothstep(inner - _RadialSoftness, inner + _RadialSoftness, r)
+                           * (1.0 - smoothstep(outer - _RadialSoftness, outer + _RadialSoftness, r));
+                a *= band;
 
                 col.a *= a;
                 col.rgb *= col.a;
