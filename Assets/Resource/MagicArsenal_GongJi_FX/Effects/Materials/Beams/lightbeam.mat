@@ -37,8 +37,8 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _MainTex:
         m_Texture: {fileID: 2800000, guid: d7ad7facb70a3a244b411faef6c559c1, type: 3}
-        m_Scale: {x: 0.6318176, y: 1}
-        m_Offset: {x: -1047.782, y: 0}
+        m_Scale: {x: 1.786571, y: 1}
+        m_Offset: {x: -1051.5562, y: 0}
     m_Ints: []
     m_Floats:
     - _BlendOp: 0

@@ -30,18 +30,18 @@ Material:
     m_Ints: []
     m_Floats:
     - _Cull: 0
-    - _Cutoff: 0.001
+    - _Cutoff: 0
     - _DstBlend: 1
     - _EdgeFade: 0
-    - _EdgePower: 1.5
+    - _EdgePower: 1.67
     - _EdgeWidth: 0.35
-    - _Intensity: 2.8
+    - _Intensity: 2.45
     - _ScrollX: 0
-    - _ScrollY: 0
+    - _ScrollY: 0.16
     - _SoftDistance: 0.4
     - _SoftParticles: 0
     - _SrcBlend: 5
     - _ZWrite: 0
     m_Colors:
-    - _Color: {r: 0.35, g: 1.6, b: 2.2, a: 1}
+    - _Color: {r: 2.428807, g: 2.937173, b: 0, a: 1}
   m_BuildTextureStacks: []

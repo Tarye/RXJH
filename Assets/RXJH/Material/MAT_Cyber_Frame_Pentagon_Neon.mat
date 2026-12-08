@@ -43,5 +43,5 @@ Material:
     - _SrcBlend: 1
     - _ZWrite: 0
     m_Colors:
-    - _Color: {r: 0.2, g: 0.9, b: 1, a: 1}
+    - _Color: {r: 1, g: 0.19999999, b: 0.45416793, a: 1}
   m_BuildTextureStacks: []
