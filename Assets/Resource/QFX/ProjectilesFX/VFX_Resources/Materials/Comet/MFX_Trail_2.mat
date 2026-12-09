@@ -167,5 +167,5 @@ Material:
     - _MainTilingOffset: {r: 0.8, g: 1, b: 0, a: 0}
     - _Scroll_Dir: {r: -1, g: 0, b: 0, a: 0}
     - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
-    - _TintColor: {r: 0, g: 0.8183856, b: 1, a: 0.654902}
+    - _TintColor: {r: 0, g: 0.21061277, b: 1, a: 0.654902}
   m_BuildTextureStacks: []

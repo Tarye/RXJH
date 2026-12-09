@@ -23,7 +23,7 @@ Material:
     RenderType: Transparent
   disabledShaderPasses:
   - GRABPASS
-  m_LockedProperties: 
+  m_LockedProperties: _Color _MainTex
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
@@ -66,7 +66,7 @@ Material:
     - _ZWrite: 0
     m_Colors:
     - _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
-    - _Color: {r: 0, g: 0.9150943, b: 0.913, a: 1}
+    - _Color: {r: 0.9137255, g: 0.5340474, b: 0, a: 1}
     - _ColorAddSubDiff: {r: 1, g: 0, b: 0, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _SoftParticleFadeParams: {r: 0, g: 1, b: 0, a: 0}
