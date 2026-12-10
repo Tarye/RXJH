@@ -1,0 +1,130 @@
+﻿场景依赖报告  2026-12-10 15:35:43
+
+========================================
+场景：Assets/Out_scenes/Role_1.unity
+依赖文件数：54   体积：2.54 MB
+========================================
+
+[.png]  23 个   2.22 MB
+    Assets/Resource/Hovl Studio/8 KI levels/Textures/Glow1.png
+    Assets/Resource/Hovl Studio/8 KI levels/Textures/MaskForShader.png
+    Assets/Resource/Hovl Studio/8 KI levels/Textures/Noise34.png
+    Assets/Resource/Hovl Studio/8 KI levels/Textures/Smoke24.png
+    Assets/Resource/Hovl Studio/AAA Magic circles Vol 3/Textures/Noise1.png
+    Assets/Resource/Hovl Studio/AAA Magic circles Vol 3/Textures/Point11.png
+    Assets/Resource/Hovl Studio/HSFiles/Textures/Flare21.png
+    Assets/Resource/Hovl Studio/HSFiles/Textures/Flash31.png
+    Assets/Resource/Hovl Studio/HSFiles/Textures/Trail63.png
+    Assets/Resource/Hovl Studio/HSFiles/Textures/Trail87.png
+    Assets/Resource/Hovl Studio/HSFiles/Textures/Trail96.png
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Textures/ground_shadow.png
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Textures/Modular/drop03.png
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Textures/Modular/glow01.png
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Textures/Modular/smallglow01.png
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Textures/modular_aura03dark.png
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Textures/shadow_cloud.png
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Textures/shadow_mothball.png
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Textures/shadow_tentaclyorb.png
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Textures/verticalglow01.png
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Textures/verticalglow02.png
+    Assets/text/女刺客模型/Hero_Lilly.png
+    Assets/text/武器贴图/cq/2.png
+
+[.mat]  22 个   49.0 KB
+    Assets/Resource/Hovl Studio/8 KI levels/Materials/FlashGroundCG.mat
+    Assets/Resource/Hovl Studio/8 KI levels/Materials/Glow1cg.mat
+    Assets/Resource/Hovl Studio/8 KI levels/Materials/Smoke24cg.mat
+    Assets/Resource/Hovl Studio/AAA Magic circles Vol 3/Materials/Point11bcg.mat
+    Assets/Resource/Hovl Studio/AAA Magic circles Vol 3/Materials/Smoke24bcg.mat
+    Assets/Resource/Hovl Studio/HSFiles/Materials/Flare21cg.mat
+    Assets/Resource/Hovl Studio/HSFiles/Materials/Flash31bcg.mat
+    Assets/Resource/Hovl Studio/HSFiles/Materials/Glow2bcg.mat
+    Assets/Resource/Hovl Studio/HSFiles/Materials/Trail87bcg.mat
+    Assets/Resource/Hovl Studio/HSFiles/Materials/TrailShader8.mat
+    Assets/Resource/Hovl Studio/HSFiles/Materials/TwoSides45.mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Materials/Aura/ModularAura03Dark.mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Materials/Ground/GroundShadow.mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Materials/Misc/VerticalGlow01.mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Materials/Missiles/Shadow/ShadowCloud.mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Materials/Missiles/Shadow/ShadowMothball.mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Materials/Missiles/Shadow/ShadowTentacles.mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Materials/Modular/drop03(Modular).mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Materials/Modular/glow01(Modular).mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Materials/Modular/smallglow01(Modular).mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Models/Materials/sphereshield.mat
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Models/Materials/verticalglow02.mat
+
+[.shader]  4 个   57.4 KB
+    Assets/Resource/Hovl Studio/8 KI levels/Shaders/Add_CenterGlow.shader
+    Assets/Resource/Hovl Studio/8 KI levels/Shaders/Blend_CenterGlow.shader
+    Assets/Resource/Hovl Studio/8 KI levels/Shaders/Blend_TwoSides.shader
+    Assets/Resource/Hovl Studio/HSFiles/Shaders/AddTrail.shader
+
+[.fbx]  3 个   215.6 KB
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Models/aura_straight.FBX
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Models/mp_shield.FBX
+    Assets/text/女刺客模型/女刺客模型.FBX
+
+[.cs]  1 个   772 B
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Scripts/MagicRotation.cs
+
+========================================
+场景：Assets/Out_scenes/weapon_1.unity
+依赖文件数：28   体积：10.82 MB
+========================================
+
+[.png]  11 个   9.16 MB
+    Assets/Resource/Hovl Studio/8 KI levels/Textures/Glow1.png
+    Assets/Resource/Hovl Studio/AAA Magic circles Vol 3/Textures/Gradient15.png
+    Assets/Resource/Hovl Studio/AAA Magic circles Vol 3/Textures/Gradient3r.png
+    Assets/Resource/Hovl Studio/AAA Magic circles Vol 3/Textures/Waves21.png
+    Assets/Resource/Hovl Studio/HSFiles/Textures/Trail96.png
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Textures/Flare/FX_Flare_13.png
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Textures/Mask/FX_Mask_1.png
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Textures/Noise/FX_Noise_10.png
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Textures/Other/FX_Feather_2x1.png
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Textures/Smoke/FX_Smoke_4_5x5.png
+    Assets/text/武器贴图/cq/1.png
+
+[.mat]  8 个   24.1 KB
+    Assets/Resource/Hovl Studio/8 KI levels/Materials/Glow1cg.mat
+    Assets/Resource/Hovl Studio/AAA Magic circles Vol 3/Materials/Waves22cg.mat
+    Assets/Resource/Hovl Studio/HSFiles/Materials/TrailShader8.mat
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Materials/Priest/MFX_Feather.mat
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Materials/Priest/MFX_Smoke.mat
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Materials/Priest/MFX_Spark_2.mat
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Materials/Priest/MFX_Star.mat
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Materials/Priest/MFX_Trail.mat
+
+[.shader]  4 个   51.4 KB
+    Assets/Resource/Hovl Studio/8 KI levels/Shaders/Add_CenterGlow.shader
+    Assets/Resource/Hovl Studio/HSFiles/Shaders/AddTrail.shader
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Shaders/PFX_Particles.shader
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Shaders/PFX_Trail.shader
+
+[.fbx]  2 个   83.7 KB
+    Assets/Resource/Blink/Art/Weapons/LowPoly/FreeSwords/Sword15/Sword15_FBX.fbx
+    Assets/Resource/Hovl Studio/Toon Projectiles 2/Models/ShellQuad.fbx
+
+[.tga]  2 个   1.50 MB
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Textures/Flare/FX_Flare_9.TGA
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Textures/Glow/FX_Glow_1.TGA
+
+========================================
+风险提示
+========================================
+
+① 脚本 1 个（客户工程若没有这些类，预制体会 Missing Script）：
+    Assets/Resource/MagicArsenal_GongJi_FX/Effects/Scripts/MagicRotation.cs
+
+② Shader 6 个（需确认客户工程是否支持自定义 shader）：
+    Assets/Resource/Hovl Studio/8 KI levels/Shaders/Add_CenterGlow.shader
+    Assets/Resource/Hovl Studio/8 KI levels/Shaders/Blend_CenterGlow.shader
+    Assets/Resource/Hovl Studio/8 KI levels/Shaders/Blend_TwoSides.shader
+    Assets/Resource/Hovl Studio/HSFiles/Shaders/AddTrail.shader
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Shaders/PFX_Particles.shader
+    Assets/Resource/QFX/ProjectilesFX/VFX_Resources/Shaders/PFX_Trail.shader
+
+③ 来自 Assets/Resource 的第三方资源 70 个（体积/版权/依赖最多）
+
+合计依赖（去重）：74 个文件，13.35 MB
