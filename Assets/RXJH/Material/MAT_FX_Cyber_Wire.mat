@@ -32,6 +32,9 @@ Material:
     - _Cull: 0
     - _Cutoff: 0.001
     - _DstBlend: 1
+    - _EdgeFade: 0
+    - _EdgePower: 1.5
+    - _EdgeWidth: 0.35
     - _Intensity: 2.4
     - _ScrollX: 0
     - _ScrollY: 0
@@ -40,5 +43,5 @@ Material:
     - _SrcBlend: 5
     - _ZWrite: 0
     m_Colors:
-    - _Color: {r: 0.35, g: 2.0, b: 2.6, a: 1}
+    - _Color: {r: 0, g: 0.5859566, b: 0.7990316, a: 1}
   m_BuildTextureStacks: []
